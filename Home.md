@@ -1,5 +1,9 @@
-# Welcome to the GameIT wiki!
+#Run
 
+0. Install all the library needed
+1. Open (```PhysicalTable.pde```)
+2. press k to load the keystone mode
+3. once the keystone is done press S to save it (L to load)
 # Installation
 
 ## Libraries
@@ -13,5 +17,5 @@ Click on that option to add the code: import ai.pathfinder.*;
 
 # Classes
 * Physical Table: Main
-* Drawer: Handle the keystoning and the multi projection
+* Drawer: Handle the keystoning and the multi projection (```nbProjector=3```)
 * RoadNetwork: Read a geojson file and create a road network 
