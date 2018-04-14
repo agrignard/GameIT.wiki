@@ -1,7 +1,7 @@
 #Run
 
-0. Install all the library needed
-1. Open (```PhysicalTable.pde```)
+0. Install all the library needed and have 3 projectors (you need to have projector 1 set to screen 1, projector to sceeen 2 and projector 3 to screen 3 (should works both for windows and mac)
+1. Open (```PhysicalTable.pde```) 
 2. press k to load the keystone mode
 3. once the keystone is done press S to save it (L to load)
 # Installation
