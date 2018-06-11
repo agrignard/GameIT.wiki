@@ -14,7 +14,4 @@ To add the library to your project, put the unzipped folder ai_path into the fol
 Next time you start Processing you should have a menu option of Sketch > Import Library > ai.pathfinder
 Click on that option to add the code: import ai.pathfinder.*;
 
-# Classes
-* Physical Table: Main
-* Drawer: Handle the keystoning and the multi projection (```nbProjector=3```)
-* RoadNetwork: Read a geojson file and create a road network 
+
