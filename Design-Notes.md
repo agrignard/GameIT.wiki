@@ -24,7 +24,7 @@
 # Simulation
 ## Simulation (heat maps on table)
 * Walkable access from home to:
-* Jobs
+* Jobs (Work proximity (compute the value only for residential (get the walkability circle ( get the number of office and the number of floor))
 * Parks & recreation
 * Amenities
 * Schools
